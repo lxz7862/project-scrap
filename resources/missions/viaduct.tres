@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="ScrapMission" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/mission.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+code = "VIA-02"
+length = 7040
+deck_y = 296
+district_number = 2
+field_theme = 1
+sectors = Array[Dictionary]([{
+"bounds": Vector2(64, 1136),
+"label": "demo_entry",
+"hint": "demo_boost",
+"locked": false,
+"squads": [[142, []], [938, [["rivet", Vector2(1092, 295), "", Vector2(1048, 1130)]]]]
+}, {
+"bounds": Vector2(1136, 3712),
+"label": "demo_fork",
+"hint": "demo_route",
+"locked": false,
+"squads": [
+[1160, [["sentry", Vector2(1340, 191), "", Vector2(1190, 1480)], ["bulwark", Vector2(1530, 295), "cannon", Vector2(1420, 1622)], ["rivet", Vector2(1744, 295), "blade", Vector2(1668, 1880)]]],
+[1792, [["sentry", Vector2(1910, 177), "", Vector2(1646, 1970)], ["rivet", Vector2(2110, 295), "", Vector2(2000, 2200)], ["bulwark", Vector2(2342, 295), "cannon", Vector2(2268, 2490)]]],
+[2450, [["sentry", Vector2(2768, 173), "", Vector2(2588, 2940)], ["rivet", Vector2(2674, 295), "blade", Vector2(2520, 2792)], ["sentry", Vector2(3030, 295), "", Vector2(2928, 3130)]]],
+[3040, [["sentry", Vector2(3296, 198), "", Vector2(3198, 3426)], ["bulwark", Vector2(3482, 295), "cannon", Vector2(3420, 3610)]]]]
+}, {
+"bounds": Vector2(3840, 4800),
+"label": "demo_throat",
+"hint": "demo_merge",
+"locked": true,
+"trigger": 3880,
+"relay": 108.0,
+"squads": [
+[0, [["rivet", Vector2(4122, 295), "blade", Vector2(3978, 4330)], ["sentry", Vector2(4438, 295), "", Vector2(4304, 4548)]]],
+[14, [["rivet", Vector2(4216, 295), "blade", Vector2(3990, 4490)], ["bulwark", Vector2(4652, 295), "cannon", Vector2(4352, 4730)]]],
+[28, [["rivet", Vector2(4250, 295), "", Vector2(3996, 4470)], ["rivet", Vector2(4624, 295), "", Vector2(4450, 4734)]]],
+[42, [["sentry", Vector2(4172, 295), "", Vector2(3952, 4360)], ["sentry", Vector2(4626, 295), "", Vector2(4388, 4740)]]],
+[56, [["bulwark", Vector2(4450, 295), "", Vector2(4112, 4740)]]],
+[70, [["rivet", Vector2(3984, 295), "", Vector2(3900, 4568)], ["bulwark", Vector2(4632, 295), "", Vector2(4340, 4740)]]],
+[84, [["rivet", Vector2(4120, 295), "", Vector2(3956, 4712)], ["sentry", Vector2(4670, 295), "", Vector2(4328, 4750)]]],
+[102, [["bulwark", Vector2(4600, 295), "cannon", Vector2(4340, 4732)], ["rivet", Vector2(4440, 295), "", Vector2(4156, 4668)]]]]
+}, {
+"bounds": Vector2(4800, 5800),
+"label": "demo_apron",
+"hint": "demo_transfer",
+"locked": true,
+"trigger": 5250,
+"relay": 130.0,
+"squads": [
+[0, [["kite", Vector2(5368, 200), "", Vector2(5120, 5530)], ["sentry", Vector2(5560, 295), "", Vector2(5568, 5746)]]],
+[15, [["sentry", Vector2(5360, 295), "", Vector2(5210, 5470)], ["rivet", Vector2(5700, 295), "blade", Vector2(5528, 5774)]]],
+[29, [["bulwark", Vector2(5666, 295), "cannon", Vector2(5540, 5758)]]],
+[43, [["rivet", Vector2(5410, 295), "", Vector2(5304, 5520)], ["sentry", Vector2(5704, 295), "", Vector2(5580, 5768)]]],
+[57, [["kite", Vector2(5436, 207), "", Vector2(5200, 5510)]]],
+[71, [["bulwark", Vector2(5690, 295), "cannon", Vector2(5564, 5768)]]],
+[88, [["sentry", Vector2(5320, 295), "", Vector2(5210, 5450)], ["rivet", Vector2(5660, 295), "", Vector2(5528, 5758)]]],
+[106, [["kite", Vector2(5370, 214), "", Vector2(5158, 5508)], ["rivet", Vector2(5640, 295), "", Vector2(5534, 5758)]]],
+[124, [["sentry", Vector2(5734, 295), "", Vector2(5570, 5770)], ["rivet", Vector2(5676, 295), "", Vector2(5494, 5768)]]]]
+}, {
+"bounds": Vector2(5800, 7022),
+"label": "demo_warden",
+"locked": true,
+"squads": [[5920, [["warden", Vector2(6428, 294), "cannon"]]]]
+}])
+terrain = Array[Dictionary]([
+{"rect": Rect2(0, 296, 572, 124), "style": "deck"},
+{"rect": Rect2(902, 296, 6138, 124), "style": "deck"},
+{"rect": Rect2(224, 270, 86, 26), "style": "container"},
+{"rect": Rect2(332, 232, 110, 16), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(462, 192, 186, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [67]},
+{"rect": Rect2(840, 192, 214, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [117, 185]},
+{"rect": Rect2(1118, 192, 392, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [41, 251, 354]},
+{"rect": Rect2(1576, 178, 420, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [94, 326]},
+{"rect": Rect2(2080, 159, 394, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [100, 322]},
+{"rect": Rect2(2550, 174, 418, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [60, 261, 356]},
+{"rect": Rect2(3060, 199, 414, 18), "style": "viaduct", "upper": true, "lit_edge": true, "pylons": [74, 275, 370]},
+{"rect": Rect2(1290, 261, 74, 35), "style": "container"},
+{"rect": Rect2(1840, 267, 86, 29), "style": "rubble"},
+{"rect": Rect2(2172, 261, 68, 35), "style": "container"},
+{"rect": Rect2(2414, 246, 96, 14), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(2506, 212, 72, 14), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(2866, 248, 87, 48), "style": "container"},
+{"rect": Rect2(3145, 263, 72, 33), "style": "rubble"},
+{"rect": Rect2(3502, 232, 113, 15), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(3641, 263, 120, 16), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(3900, 214, 366, 17), "style": "roof"},
+{"rect": Rect2(4394, 212, 345, 17), "style": "roof"},
+{"rect": Rect2(5016, 264, 80, 32), "style": "container"},
+{"rect": Rect2(5140, 219, 168, 16), "style": "grate", "upper": true, "lit_edge": true},
+{"rect": Rect2(5372, 250, 126, 16), "style": "viaduct", "upper": true, "lit_edge": true}
+])
+caches = Array[Dictionary]([
+{"weapon": "cannon", "at": Vector2(3386, 198)},
+{"weapon": "pulse", "at": Vector2(4878, 294)}
+])
+repair_points = Array[float]([4010.0, 4538.0, 5320.0, 5624.0, 5740.0])
+signs = Array[Dictionary]([
+{"at": Vector2(153, 296), "text": "02   VIA EAST"},
+{"at": Vector2(546, 192), "text": "BOOST   >>", "amber": true},
+{"at": Vector2(858, 192), "text": "LAND"},
+{"at": Vector2(973, 192), "text": "UPPER   >>"},
+{"at": Vector2(1029, 296), "text": "SERVICE   >>"},
+{"at": Vector2(2430, 246), "text": "CROSSOVER"},
+{"at": Vector2(3346, 199), "text": "SALVAGE"},
+{"at": Vector2(3680, 296), "text": "MERGE   >>"},
+{"at": Vector2(3825, 296), "text": "SERVICE LOCK", "amber": true},
+{"at": Vector2(5705, 296), "text": "AIRLOCK   >>"}
+])

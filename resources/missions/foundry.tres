@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="ScrapMission" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/mission.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+code = "FDY-01"
+length = 7616
+deck_y = 296
+sectors = Array[Dictionary]([{
+"bounds": Vector2(144, 1472),
+"label": "sector_1",
+"locked": false,
+"squads": [[236, [["rivet", Vector2(368, 295), "blade"], ["sentry", Vector2(552, 295), "pulse"]]],
+[795, [["bulwark", Vector2(1036, 295), "cannon"], ["rivet", Vector2(1160, 295), "blade"], ["sentry", Vector2(1320, 295), "pulse"]]]]
+}, {
+"bounds": Vector2(1544, 3072),
+"label": "sector_2",
+"hint": "viaduct_hint",
+"locked": false,
+"squads": [[1620, [["sentry", Vector2(2038, 163), "pulse", Vector2(1980, 2160)], ["rivet", Vector2(1784, 295), "blade"], ["bulwark", Vector2(2110, 295), "cannon"]]],
+[2390, [["sentry", Vector2(2608, 152), "pulse", Vector2(2520, 2704)], ["rivet", Vector2(2554, 295), "blade"], ["sentry", Vector2(2830, 295), "pulse"]]]]
+}, {
+"bounds": Vector2(3144, 4512),
+"label": "sector_3",
+"locked": true,
+"squads": [[3260, [["rivet", Vector2(3428, 295), "blade"], ["rivet", Vector2(3710, 295), "blade"], ["bulwark", Vector2(3948, 295), "cannon"]]]]
+}, {
+"bounds": Vector2(4584, 6752),
+"label": "sector_4",
+"hint": "shaft_hint",
+"locked": false,
+"squads": [[4658, [["kite", Vector2(4872, 218), "blade", Vector2(4760, 5010)], ["rivet", Vector2(4970, 295), "blade"]]],
+[5330, [["kite", Vector2(5535, 209), "cannon", Vector2(5390, 5690)], ["sentry", Vector2(5528, 295), "pulse"]]],
+[6070, [["kite", Vector2(6380, 232), "cannon", Vector2(6250, 6630)], ["bulwark", Vector2(6500, 295), "cannon"]]]]
+}, {
+"bounds": Vector2(6816, 7598),
+"label": "sector_5",
+"locked": true,
+"squads": [[6884, [["warden", Vector2(7360, 294), "cannon"]]]]
+}])
+terrain = Array[Dictionary]([{
+"rect": Rect2(0, 296, 5088, 122), "style": "deck"
+}, {"rect": Rect2(5248, 296, 464, 122), "style": "deck"
+}, {"rect": Rect2(5888, 296, 1728, 122), "style": "deck"
+}, {"rect": Rect2(560, 270, 80, 26), "style": "container"
+}, {"rect": Rect2(700, 238, 112, 16), "style": "grate", "upper": true
+}, {"rect": Rect2(1216, 271, 78, 25), "style": "rubble"
+}, {"rect": Rect2(1672, 252, 106, 16), "style": "grate", "upper": true
+}, {"rect": Rect2(1816, 208, 106, 16), "style": "grate", "upper": true
+}, {"rect": Rect2(1960, 164, 220, 19), "style": "viaduct", "upper": true
+}, {"rect": Rect2(2220, 142, 226, 19), "style": "viaduct", "upper": true
+}, {"rect": Rect2(2484, 153, 252, 19), "style": "viaduct", "upper": true
+}, {"rect": Rect2(2776, 205, 176, 17), "style": "viaduct", "upper": true
+}, {"rect": Rect2(3198, 214, 1250, 17), "style": "roof"
+}, {"rect": Rect2(4620, 261, 86, 35), "style": "rubble"
+}, {"rect": Rect2(4752, 225, 96, 16), "style": "grate", "upper": true
+}, {"rect": Rect2(4908, 239, 108, 16), "style": "rubble", "upper": true
+}, {"rect": Rect2(5050, 203, 88, 15), "style": "grate", "upper": true
+}, {"rect": Rect2(5222, 191, 116, 16), "style": "rubble", "upper": true
+}, {"rect": Rect2(5152, 333, 72, 17), "style": "grate", "upper": true
+}, {"rect": Rect2(5448, 244, 120, 17), "style": "grate", "upper": true
+}, {"rect": Rect2(5598, 209, 136, 17), "style": "rubble", "upper": true
+}, {"rect": Rect2(5810, 198, 142, 17), "style": "grate", "upper": true
+}, {"rect": Rect2(5774, 335, 87, 17), "style": "grate", "upper": true
+}, {"rect": Rect2(6040, 225, 154, 16), "style": "rubble", "upper": true
+}, {"rect": Rect2(6208, 259, 68, 37), "style": "container"
+}, {"rect": Rect2(6400, 226, 154, 18), "style": "grate", "upper": true
+}])

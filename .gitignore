@@ -1,0 +1,47 @@
+# Godot imports, installed tools, exports, and local IDE state
+/.godot/
+/.local/
+/build/
+/.antigravity/
+/.agents/skills/codex-delegate/
+/.codex/
+/.idea/
+/.vscode/
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Credentials, signing material, and per-user profiles
+.env
+.env.*
+!.env.example
+!.env.sample
+.git-credentials
+.netrc
+.npmrc
+.pypirc
+.ssh/
+.aws/
+.gnupg/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+export_credentials.cfg
+pilot.cfg
+pilot-*.cfg
+*.log
+
+# Local art references and generated transaction records
+/art_work/**/reference.jpg
+/art_work/**/prepared.json
+/art_work/**/transaction.json
+/art_work/**/failed-apply.json
+/art_work/**/rolled-back.json
+/art_work/**/backups/

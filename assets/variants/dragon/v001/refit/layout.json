@@ -1,0 +1,347 @@
+{
+  "source": "art_work/dragon/v001/ready/assembly.png",
+  "frame_origin": [
+    45,
+    94
+  ],
+  "joint_positions": {
+    "body": [
+      45,
+      53
+    ],
+    "neck": [
+      48,
+      32
+    ],
+    "shoulder": [
+      36,
+      32
+    ],
+    "elbow": [
+      38,
+      46
+    ],
+    "wrist": [
+      57,
+      48
+    ],
+    "grip": [
+      61,
+      49
+    ],
+    "muzzle": [
+      83,
+      42
+    ],
+    "dorsal": [
+      28,
+      20
+    ],
+    "rear_hip": [
+      31,
+      55
+    ],
+    "rear_knee": [
+      27,
+      67
+    ],
+    "rear_ankle": [
+      17,
+      84
+    ],
+    "front_hip": [
+      47,
+      57
+    ],
+    "front_knee": [
+      55,
+      66
+    ],
+    "front_ankle": [
+      56,
+      84
+    ],
+    "rear_sole": [
+      22,
+      94
+    ],
+    "front_sole": [
+      63,
+      94
+    ]
+  },
+  "parts": {
+    "rear_leg": {
+      "crop": [
+        18,
+        47,
+        44,
+        73
+      ],
+      "pivot": [
+        13,
+        8
+      ],
+      "reference_point": [
+        31,
+        55
+      ],
+      "z": 0
+    },
+    "rear_shin": {
+      "crop": [
+        11,
+        61,
+        39,
+        91
+      ],
+      "pivot": [
+        16,
+        6
+      ],
+      "reference_point": [
+        27,
+        67
+      ],
+      "z": 1
+    },
+    "rear_foot": {
+      "crop": [
+        7,
+        75,
+        37,
+        95
+      ],
+      "pivot": [
+        10,
+        9
+      ],
+      "reference_point": [
+        17,
+        84
+      ],
+      "z": 2
+    },
+    "leg": {
+      "crop": [
+        40,
+        50,
+        61,
+        72
+      ],
+      "pivot": [
+        7,
+        7
+      ],
+      "reference_point": [
+        47,
+        57
+      ],
+      "z": 3
+    },
+    "shin": {
+      "crop": [
+        44,
+        58,
+        67,
+        91
+      ],
+      "pivot": [
+        11,
+        8
+      ],
+      "reference_point": [
+        55,
+        66
+      ],
+      "z": 4
+    },
+    "foot": {
+      "crop": [
+        45,
+        77,
+        78,
+        95
+      ],
+      "pivot": [
+        11,
+        7
+      ],
+      "reference_point": [
+        56,
+        84
+      ],
+      "z": 5
+    },
+    "dorsal": {
+      "crop": [
+        18,
+        3,
+        79,
+        25
+      ],
+      "pivot": [
+        10,
+        17
+      ],
+      "reference_point": [
+        28,
+        20
+      ],
+      "z": 6
+    },
+    "booster": {
+      "crop": [
+        13,
+        32,
+        30,
+        50
+      ],
+      "pivot": [
+        9,
+        7
+      ],
+      "reference_point": [
+        22,
+        39
+      ],
+      "z": 7
+    },
+    "core": {
+      "crop": [
+        27,
+        8,
+        59,
+        55
+      ],
+      "pivot": [
+        18,
+        45
+      ],
+      "reference_point": [
+        45,
+        53
+      ],
+      "z": 8
+    },
+    "pelvis": {
+      "crop": [
+        29,
+        46,
+        47,
+        55
+      ],
+      "pivot": [
+        16,
+        7
+      ],
+      "reference_point": [
+        45,
+        53
+      ],
+      "z": 9
+    },
+    "head": {
+      "crop": [
+        40,
+        17,
+        78,
+        38
+      ],
+      "pivot": [
+        8,
+        15
+      ],
+      "reference_point": [
+        48,
+        32
+      ],
+      "z": 10
+    },
+    "shoulder": {
+      "crop": [
+        12,
+        20,
+        39,
+        37
+      ],
+      "pivot": [
+        15,
+        8
+      ],
+      "reference_point": [
+        27,
+        28
+      ],
+      "z": 11
+    },
+    "arm": {
+      "crop": [
+        28,
+        26,
+        47,
+        52
+      ],
+      "pivot": [
+        8,
+        6
+      ],
+      "reference_point": [
+        36,
+        32
+      ],
+      "z": 12
+    },
+    "forearm": {
+      "crop": [
+        33,
+        40,
+        65,
+        55
+      ],
+      "pivot": [
+        5,
+        6
+      ],
+      "reference_point": [
+        38,
+        46
+      ],
+      "z": 13
+    },
+    "pulse": {
+      "crop": [
+        51,
+        37,
+        86,
+        56
+      ],
+      "pivot": [
+        10,
+        12
+      ],
+      "reference_point": [
+        61,
+        49
+      ],
+      "z": 14
+    },
+    "hand": {
+      "crop": [
+        51,
+        41,
+        68,
+        56
+      ],
+      "pivot": [
+        6,
+        7
+      ],
+      "reference_point": [
+        57,
+        48
+      ],
+      "z": 15
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "family": "expansion",
+  "version": "v003_m1",
+  "reference": "reference.png",
+  "generator": "Codex built-in ImageGen",
+  "prompt_file": "prompt.txt",
+  "palette": "expansion",
+  "pixel_size": 8,
+  "standalone_parts": true,
+  "outline": "#131c24",
+  "assets": {
+    "dreadnought_head": {
+      "target": "helios.head",
+      "source": "source.png",
+      "crop": [
+        0,
+        0,
+        368,
+        362
+      ],
+      "content": [
+        22,
+        15
+      ]
+    },
+    "dreadnought_core": {
+      "target": "helios.core",
+      "source": "source.png",
+      "crop": [
+        368,
+        0,
+        727,
+        362
+      ],
+      "content": [
+        31,
+        23
+      ]
+    },
+    "dreadnought_shoulder": {
+      "target": "helios.shoulder",
+      "source": "source.png",
+      "crop": [
+        727,
+        0,
+        1076,
+        362
+      ],
+      "content": [
+        25,
+        14
+      ]
+    },
+    "dreadnought_cannon": {
+      "target": "mortar.cannon",
+      "source": "source.png",
+      "crop": [
+        1076,
+        0,
+        1448,
+        362
+      ],
+      "content": [
+        29,
+        12
+      ],
+      "anchors": {
+        "grip": [
+          7,
+          9
+        ],
+        "muzzle": [
+          34,
+          8
+        ]
+      }
+    },
+    "seraph_head": {
+      "target": "valkyrie.head",
+      "source": "source.png",
+      "crop": [
+        0,
+        362,
+        368,
+        724
+      ],
+      "content": [
+        18,
+        13
+      ]
+    },
+    "seraph_core": {
+      "target": "valkyrie.core",
+      "source": "source.png",
+      "crop": [
+        368,
+        362,
+        727,
+        724
+      ],
+      "content": [
+        27,
+        22
+      ]
+    },
+    "seraph_shoulder": {
+      "target": "valkyrie.shoulder",
+      "source": "source.png",
+      "crop": [
+        727,
+        362,
+        1076,
+        724
+      ],
+      "content": [
+        21,
+        13
+      ]
+    },
+    "seraph_wings": {
+      "target": "valkyrie.booster",
+      "source": "source.png",
+      "crop": [
+        1076,
+        362,
+        1448,
+        724
+      ],
+      "content": [
+        25,
+        27
+      ]
+    },
+    "seraph_blade_lance": {
+      "target": "valkyrie.lance",
+      "source": "source.png",
+      "crop": [
+        0,
+        724,
+        368,
+        1086
+      ],
+      "content": [
+        34,
+        11
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          8
+        ],
+        "muzzle": [
+          40,
+          8
+        ]
+      }
+    },
+    "dreadnought_arm": {
+      "target": "rook.arm",
+      "source": "source.png",
+      "crop": [
+        368,
+        724,
+        727,
+        1086
+      ],
+      "content": [
+        15,
+        20
+      ],
+      "resource": null,
+      "anchors": {
+        "pivot": [
+          8,
+          5
+        ]
+      }
+    },
+    "rail_repeater": {
+      "target": "mortar.cannon",
+      "source": "source.png",
+      "crop": [
+        727,
+        724,
+        1076,
+        1086
+      ],
+      "content": [
+        29,
+        11
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          9
+        ],
+        "muzzle": [
+          34,
+          8
+        ]
+      }
+    },
+    "orbital_funnel": {
+      "target": "wasp.booster",
+      "source": "source.png",
+      "crop": [
+        1076,
+        724,
+        1448,
+        1086
+      ],
+      "content": [
+        19,
+        15
+      ],
+      "canvas": [
+        24,
+        28
+      ],
+      "offset": [
+        1,
+        12
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          21
+        ]
+      }
+    }
+  },
+  "tests": [
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 240
+    }
+  ]
+}

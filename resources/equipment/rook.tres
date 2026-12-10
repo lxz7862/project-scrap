@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ScrapChassis" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/chassis.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_head.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_core.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_arm.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_leg.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_booster.tres" id="6"]
+[ext_resource type="Resource" path="res://resources/equipment/rook_shoulder.tres" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/parts/rook_shin.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/parts/rook_pelvis.png" id="9"]
+
+[resource]
+script = ExtResource("1")
+head = ExtResource("2")
+core = ExtResource("3")
+arm = ExtResource("4")
+leg = ExtResource("5")
+booster = ExtResource("6")
+shoulder = ExtResource("7")
+shin = ExtResource("8")
+pelvis = ExtResource("9")

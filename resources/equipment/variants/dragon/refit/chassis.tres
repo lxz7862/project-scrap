@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="ScrapChassis" load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/chassis.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/head.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/core.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/arm.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/leg.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/booster.tres" id="6"]
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/shoulder.tres" id="7"]
+
+[ext_resource type="Texture2D" path="res://assets/variants/dragon/v001/refit/shin.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/variants/dragon/v001/refit/pelvis.png" id="9"]
+
+[ext_resource type="Resource" path="res://resources/equipment/variants/dragon/refit/dorsal.tres" id="10"]
+
+[resource]
+script = ExtResource("1")
+head = ExtResource("2")
+core = ExtResource("3")
+arm = ExtResource("4")
+leg = ExtResource("5")
+booster = ExtResource("6")
+shoulder = ExtResource("7")
+shin = ExtResource("8")
+pelvis = ExtResource("9")
+dorsal = ExtResource("10")
+head_mount = Vector2(3, -21)
+dorsal_mount = Vector2(-17, -33)
+arm_mount = Vector2(-9, -21)
+hand_offset = Vector2(21, 16)
+silhouette = &"dragon"
+shin_pivot = Vector2(11, 8)
+pelvis_pivot = Vector2(16, 7)

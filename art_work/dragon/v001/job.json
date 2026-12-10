@@ -1,0 +1,117 @@
+{
+  "family": "dragon",
+  "version": "v001",
+  "reference": "reference.jpg",
+  "generator": "Codex built-in ImageGen",
+  "prompt_file": "prompts.md",
+  "palette": "scrap_orange",
+  "pixel_size": 8,
+  "assets": {
+    "assembly": {
+      "target": "dragon.reference",
+      "source": "full-imagegen.png"
+    },
+    "head": {
+      "target": "dragon.head",
+      "source": "parts-imagegen.png",
+      "grid": [
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    "core": {
+      "target": "dragon.core",
+      "source": "parts-imagegen.png",
+      "grid": [
+        1,
+        0,
+        3,
+        3
+      ]
+    },
+    "dorsal": {
+      "target": "dragon.dorsal",
+      "source": "parts-imagegen.png",
+      "grid": [
+        2,
+        0,
+        3,
+        3
+      ]
+    },
+    "leg": {
+      "target": "dragon.leg",
+      "source": "parts-imagegen.png",
+      "grid": [
+        0,
+        1,
+        3,
+        3
+      ]
+    },
+    "shin": {
+      "target": "dragon.shin",
+      "source": "parts-imagegen.png",
+      "grid": [
+        1,
+        1,
+        3,
+        3
+      ]
+    },
+    "pelvis": {
+      "target": "dragon.pelvis",
+      "source": "parts-imagegen.png",
+      "grid": [
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    "arm": {
+      "target": "dragon.arm",
+      "source": "parts-imagegen.png",
+      "grid": [
+        0,
+        2,
+        3,
+        3
+      ]
+    },
+    "booster": {
+      "target": "dragon.booster",
+      "source": "parts-imagegen.png",
+      "grid": [
+        1,
+        2,
+        3,
+        3
+      ]
+    },
+    "pulse": {
+      "target": "dragon.pulse",
+      "source": "parts-imagegen.png",
+      "grid": [
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  },
+  "tests": [
+    {
+      "script": "tests/run.gd",
+      "expect": "GAME PASS",
+      "frames": 240
+    },
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 720
+    }
+  ]
+}

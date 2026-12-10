@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ScrapChassis" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/chassis.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_head.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_core.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_arm.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_leg.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_booster.tres" id="6"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_shoulder.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+head = ExtResource("2")
+core = ExtResource("3")
+arm = ExtResource("4")
+leg = ExtResource("5")
+booster = ExtResource("6")
+shoulder = ExtResource("7")
+silhouette = &"bulwark"

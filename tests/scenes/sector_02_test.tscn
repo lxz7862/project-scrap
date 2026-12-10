@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/main.tscn" id="1"]
+[ext_resource type="Script" path="res://tests/scenes/sector_02_test.gd" id="2"]
+[ext_resource type="PackedScene" path="res://tests/scenes/dragon_pilot.tscn" id="3"]
+
+[node name="Sector02Test" instance=ExtResource("1")]
+script = ExtResource("2")
+preview_pilot_scene = ExtResource("3")

@@ -1,0 +1,24 @@
+{
+  "canvas": [
+    640,
+    360
+  ],
+  "floor_y": 254,
+  "zoom": 1,
+  "reference_size": [
+    77,
+    90
+  ],
+  "before_size": [
+    61,
+    80
+  ],
+  "after_size": [
+    77,
+    90
+  ],
+  "before_knee_span": 15.3430528640747,
+  "after_knee_span": 28.0,
+  "before_shape_iou": 0.43971942130644454,
+  "after_changed_rgb_pixels": 0
+}

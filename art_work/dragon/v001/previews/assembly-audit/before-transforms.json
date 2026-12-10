@@ -1,0 +1,197 @@
+[
+	{
+		"at": [
+			-8.0,
+			-34.0
+		],
+		"basis": [
+			"(0.99975, 0.022371)",
+			"(-0.022371, 0.99975)"
+		],
+		"offset": [
+			-9.0,
+			-5.0
+		],
+		"texture": "res://assets/variants/dragon/v001/leg.png"
+	},
+	{
+		"at": [
+			-8.35793590545654,
+			-18.0040054321289
+		],
+		"basis": [
+			"(0.995854, 0.090969)",
+			"(-0.090969, 0.995854)"
+		],
+		"offset": [
+			-10.0,
+			-5.0
+		],
+		"texture": "res://assets/variants/dragon/v001/shin.png"
+	},
+	{
+		"at": [
+			5.0,
+			-34.0
+		],
+		"basis": [
+			"(0.992274, -0.12407)",
+			"(0.12407, 0.992274)"
+		],
+		"offset": [
+			-9.0,
+			-5.0
+		],
+		"texture": "res://assets/variants/dragon/v001/leg.png"
+	},
+	{
+		"at": [
+			6.98511695861816,
+			-18.1236228942871
+		],
+		"basis": [
+			"(0.998451, -0.05564)",
+			"(0.05564, 0.998451)"
+		],
+		"offset": [
+			-10.0,
+			-5.0
+		],
+		"texture": "res://assets/variants/dragon/v001/shin.png"
+	},
+	{
+		"at": [
+			-13.0,
+			-60.0
+		],
+		"basis": [
+			"(1.0, 0.0)",
+			"(0.0, 1.0)"
+		],
+		"offset": [
+			-9.0,
+			-21.0
+		],
+		"texture": "res://assets/variants/dragon/v001/dorsal.png"
+	},
+	{
+		"at": [
+			-11.0,
+			-48.0
+		],
+		"basis": [
+			"(0.996802, -0.079915)",
+			"(0.079915, 0.996802)"
+		],
+		"offset": [
+			-14.0,
+			-14.0
+		],
+		"texture": "res://assets/variants/dragon/v001/booster.png"
+	},
+	{
+		"at": [
+			-9.0,
+			-51.0
+		],
+		"basis": [
+			"(0.997523, -0.070342)",
+			"(0.070342, 0.997523)"
+		],
+		"offset": [
+			-13.0,
+			-6.0
+		],
+		"texture": "res://assets/variants/dragon/v001/arm.png"
+	},
+	{
+		"at": [
+			0.0,
+			-35.0
+		],
+		"basis": [
+			"(1.0, 0.0)",
+			"(0.0, 1.0)"
+		],
+		"offset": [
+			-14.0,
+			-8.0
+		],
+		"texture": "res://assets/variants/dragon/v001/pelvis.png"
+	},
+	{
+		"at": [
+			0.0,
+			-47.0
+		],
+		"basis": [
+			"(1.0, 0.0)",
+			"(0.0, 1.0)"
+		],
+		"offset": [
+			-17.0,
+			-17.0
+		],
+		"texture": "res://assets/variants/dragon/v001/core.png"
+	},
+	{
+		"at": [
+			7.0,
+			-58.0
+		],
+		"basis": [
+			"(1.0, 0.0)",
+			"(0.0, 1.0)"
+		],
+		"offset": [
+			-5.0,
+			-15.0
+		],
+		"texture": "res://assets/variants/dragon/v001/head.png"
+	},
+	{
+		"at": [
+			11.0,
+			-51.0
+		],
+		"basis": [
+			"(0.975897, -0.21823)",
+			"(0.21823, 0.975897)"
+		],
+		"offset": [
+			-13.0,
+			-6.0
+		],
+		"texture": "res://assets/variants/dragon/v001/arm.png"
+	},
+	{
+		"at": [
+			9.04820537567139,
+			-50.5635414123535
+		],
+		"basis": [
+			"(0.998606, -0.052775)",
+			"(0.052775, 0.998606)"
+		],
+		"offset": [
+			-12.0,
+			-8.0
+		],
+		"texture": "res://assets/parts/rook_shoulder.png"
+	},
+	{
+		"at": [
+			11.024543762207,
+			-32.5609283447266
+		],
+		"basis": [
+			"(0.993956, -0.109778)",
+			"(0.109778, 0.993956)"
+		],
+		"offset": [
+			-7.0,
+			-17.0
+		],
+		"texture": "res://assets/variants/dragon/v001/pulse.png"
+	}
+]

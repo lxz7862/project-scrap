@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="ScrapChassis" load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/chassis.gd" id="chassis"]
+[ext_resource type="Script" path="res://scripts/equipment/part.gd" id="part"]
+[ext_resource type="Texture2D" path="res://assets/parts/helios_head.png" id="head"]
+[ext_resource type="Texture2D" path="res://assets/parts/helios_core.png" id="core"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_arm.tres" id="arm"]
+[ext_resource type="Resource" path="res://resources/equipment/bulwark_leg.tres" id="leg"]
+[ext_resource type="Texture2D" path="res://assets/parts/helios_booster.png" id="booster"]
+[ext_resource type="Texture2D" path="res://assets/parts/helios_shoulder.png" id="shoulder"]
+
+[sub_resource type="Resource" id="head_part"]
+script = ExtResource("part")
+slot = &"head"
+texture = ExtResource("head")
+
+[sub_resource type="Resource" id="core_part"]
+script = ExtResource("part")
+slot = &"core"
+texture = ExtResource("core")
+
+[sub_resource type="Resource" id="booster_part"]
+script = ExtResource("part")
+slot = &"booster"
+texture = ExtResource("booster")
+
+[sub_resource type="Resource" id="shoulder_part"]
+script = ExtResource("part")
+slot = &"shoulder"
+texture = ExtResource("shoulder")
+
+[resource]
+script = ExtResource("chassis")
+head = SubResource("head_part")
+core = SubResource("core_part")
+arm = ExtResource("arm")
+leg = ExtResource("leg")
+booster = SubResource("booster_part")
+shoulder = SubResource("shoulder_part")
+silhouette = &"warden"

@@ -1,0 +1,59 @@
+{
+  "assets": {
+    "head": "assets/variants/dragon/v001/head.png",
+    "core": "assets/variants/dragon/v001/core.png",
+    "dorsal": "assets/variants/dragon/v001/dorsal.png",
+    "leg": "assets/variants/dragon/v001/leg.png",
+    "shin": "assets/variants/dragon/v001/shin.png",
+    "pelvis": "assets/variants/dragon/v001/pelvis.png",
+    "arm": "assets/variants/dragon/v001/arm.png",
+    "booster": "assets/variants/dragon/v001/booster.png",
+    "pulse": "assets/variants/dragon/v001/pulse.png"
+  },
+  "resources": {
+    "resources/equipment/variants/dragon/head.tres": {
+      "previous": "8820979c50bdb8b23da1222d604194d1dc92a21b99385801a0f45027040d221b",
+      "applied": "39c1ccd4f03062fa47a9eff94b606bebc11104e5953871fe262854fae2808d96"
+    },
+    "resources/equipment/variants/dragon/core.tres": {
+      "previous": "5f8b265ebbd17fe6d95b5603dc7d1b4aefb7beb7a9f0126b04f5c1a94e5d5083",
+      "applied": "24a7f8327c6a76a9179c03d0551851984f1e3cbe10029495ea8d3574a44006f4"
+    },
+    "resources/equipment/variants/dragon/dorsal.tres": {
+      "previous": "9985292a8e0f6711bcb0766179edb1e199a4329ec0430831e19fd5875593c930",
+      "applied": "dfc201e4cfe315580b6dfffa9198698960bab8c13210557fad5146966e839328"
+    },
+    "resources/equipment/variants/dragon/leg.tres": {
+      "previous": "4beb7bca04af40bab9cfc5423fcd69533497b9b3a3ce9746427c7d238ad30cd2",
+      "applied": "8bd51ded7196db170d1a9567abd25fa8cf308753fb76e90bac5ef24e8a469c1c"
+    },
+    "resources/equipment/variants/dragon/chassis.tres": {
+      "previous": "f77948cbb0c7504b7dcd7194a2d7cd272a2b4ccb551b3030106fdb5f6793d5aa",
+      "applied": "91c5f975ae2c58cb3d3f2a67a97e82cbc48c08919703dbc7a5e1bc2e58e47703"
+    },
+    "resources/equipment/variants/dragon/arm.tres": {
+      "previous": "3830f57c3216724cf3418d00257a438eb635f7154fd667bdec8692dbd3ec6ba2",
+      "applied": "0823473f6fcc42438a6175b6eae65c89ad8c4ac7927994d345f818f5378a7ecc"
+    },
+    "resources/equipment/variants/dragon/booster.tres": {
+      "previous": "8d64fd0cd2dd1dae95a5df507c49359c197a3b08eec026223a24c4724d8d94e6",
+      "applied": "3759d1af46460277d15a02ca0d604e5d8c5118034b61298c9e794ade1b551e10"
+    },
+    "resources/equipment/variants/dragon/pulse.tres": {
+      "previous": "e8cafc154e71740c355fa57666de9eccce11e0d19a69f387260a905d340c36da",
+      "applied": "c76f2aaba59be8877b3d4c8babeff587e038f6a089e9bba7dfaea7ec642280ad"
+    }
+  },
+  "tests": [
+    {
+      "script": "tests/run.gd",
+      "expect": "GAME PASS",
+      "frames": 240
+    },
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 720
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "assets": {
+    "stalker_head": "assets/parts/stalker_head.png",
+    "stalker_core": "assets/parts/stalker_core.png",
+    "stalker_leg": "assets/parts/stalker_leg.png",
+    "stalker_shoulder": "assets/parts/stalker_shoulder.png",
+    "mortar_head": "assets/parts/mortar_head.png",
+    "mortar_core": "assets/parts/mortar_core.png",
+    "mortar_shoulder": "assets/parts/mortar_shoulder.png",
+    "mortar_cannon": "assets/parts/mortar_cannon.png",
+    "wasp_head": "assets/parts/wasp_head.png",
+    "wasp_core": "assets/parts/wasp_core.png",
+    "wasp_booster": "assets/parts/wasp_booster.png",
+    "aegis_head": "assets/parts/aegis_head.png",
+    "aegis_core": "assets/parts/aegis_core.png",
+    "aegis_shoulder": "assets/parts/aegis_shoulder.png",
+    "valkyrie_head": "assets/parts/valkyrie_head.png",
+    "valkyrie_core": "assets/parts/valkyrie_core.png",
+    "valkyrie_shoulder": "assets/parts/valkyrie_shoulder.png",
+    "valkyrie_booster": "assets/parts/valkyrie_booster.png",
+    "valkyrie_lance": "assets/parts/valkyrie_lance.png",
+    "helios_head": "assets/parts/helios_head.png",
+    "helios_core": "assets/parts/helios_core.png",
+    "helios_shoulder": "assets/parts/helios_shoulder.png",
+    "helios_booster": "assets/parts/helios_booster.png",
+    "cryo_lance": "assets/parts/cryo_lance.png"
+  },
+  "resources": {},
+  "tests": [
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 240
+    }
+  ],
+  "idle_compare": null
+}

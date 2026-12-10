@@ -1,0 +1,25 @@
+{
+  "assets": {
+    "dreadnought_head": "assets/parts/dreadnought_head.png",
+    "dreadnought_core": "assets/parts/dreadnought_core.png",
+    "dreadnought_shoulder": "assets/parts/dreadnought_shoulder.png",
+    "dreadnought_cannon": "assets/parts/dreadnought_cannon.png",
+    "seraph_head": "assets/parts/seraph_head.png",
+    "seraph_core": "assets/parts/seraph_core.png",
+    "seraph_shoulder": "assets/parts/seraph_shoulder.png",
+    "seraph_wings": "assets/parts/seraph_wings.png",
+    "seraph_blade_lance": "assets/parts/seraph_blade_lance.png",
+    "dreadnought_arm": "assets/parts/dreadnought_arm.png",
+    "rail_repeater": "assets/parts/rail_repeater.png",
+    "orbital_funnel": "assets/parts/orbital_funnel.png"
+  },
+  "resources": {},
+  "tests": [
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 240
+    }
+  ],
+  "idle_compare": null
+}

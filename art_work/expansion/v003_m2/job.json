@@ -1,0 +1,2969 @@
+{
+  "family": "hd1x",
+  "version": "v001",
+  "reference": "reference.png",
+  "generator": "tools/asset_generators/hd1x_mecha_art.py",
+  "design_source": "source.png",
+  "prompt_file": "prompt.txt",
+  "palette": "expansion",
+  "pixel_size": 4,
+  "native_pixels": true,
+  "variant_parts": true,
+  "assets": {
+    "rook_hd_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/rook_hd_head.png",
+      "canvas": [
+        25,
+        20
+      ],
+      "content": [
+        20,
+        15
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          10
+        ]
+      }
+    },
+    "rook_hd_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/rook_hd_core.png",
+      "canvas": [
+        34,
+        32
+      ],
+      "content": [
+        30,
+        27
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          16
+        ]
+      }
+    },
+    "rook_hd_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/rook_hd_pelvis.png",
+      "canvas": [
+        28,
+        17
+      ],
+      "content": [
+        24,
+        13
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          8
+        ]
+      }
+    },
+    "rook_hd_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/rook_hd_arm.png",
+      "canvas": [
+        19,
+        29
+      ],
+      "content": [
+        13,
+        25
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          5
+        ]
+      }
+    },
+    "rook_hd_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/rook_hd_shoulder.png",
+      "canvas": [
+        27,
+        20
+      ],
+      "content": [
+        23,
+        16
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          8
+        ]
+      }
+    },
+    "rook_hd_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/rook_hd_leg.png",
+      "canvas": [
+        19,
+        25
+      ],
+      "content": [
+        14,
+        21
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          4
+        ]
+      }
+    },
+    "rook_hd_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/rook_hd_shin.png",
+      "canvas": [
+        26,
+        25
+      ],
+      "content": [
+        22,
+        21
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          4
+        ]
+      }
+    },
+    "rook_hd_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/rook_hd_booster.png",
+      "canvas": [
+        25,
+        33
+      ],
+      "content": [
+        21,
+        28
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          17
+        ]
+      }
+    },
+    "rivet_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/rivet_head.png",
+      "canvas": [
+        18,
+        15
+      ],
+      "content": [
+        14,
+        9
+      ],
+      "offset": [
+        2,
+        4
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          8
+        ]
+      }
+    },
+    "rivet_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/rivet_core.png",
+      "canvas": [
+        23,
+        23
+      ],
+      "content": [
+        19,
+        19
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          11,
+          11
+        ]
+      }
+    },
+    "rivet_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/rivet_pelvis.png",
+      "canvas": [
+        20,
+        13
+      ],
+      "content": [
+        16,
+        9
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          6
+        ]
+      }
+    },
+    "rivet_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/rivet_arm.png",
+      "canvas": [
+        14,
+        21
+      ],
+      "content": [
+        10,
+        17
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          7,
+          4
+        ]
+      }
+    },
+    "rivet_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/rivet_shoulder.png",
+      "canvas": [
+        19,
+        15
+      ],
+      "content": [
+        15,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          6
+        ]
+      }
+    },
+    "rivet_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/rivet_leg.png",
+      "canvas": [
+        14,
+        19
+      ],
+      "content": [
+        10,
+        15
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "rivet_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/rivet_shin.png",
+      "canvas": [
+        18,
+        18
+      ],
+      "content": [
+        14,
+        14
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          7,
+          3
+        ]
+      }
+    },
+    "rivet_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/rivet_booster.png",
+      "canvas": [
+        19,
+        21
+      ],
+      "content": [
+        15,
+        17
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          11
+        ]
+      }
+    },
+    "rivet_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/rivet_weapon.png",
+      "canvas": [
+        27,
+        14
+      ],
+      "content": [
+        23,
+        9
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "grip": [
+          5,
+          8
+        ],
+        "muzzle": [
+          24,
+          2
+        ]
+      }
+    },
+    "sentry_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/sentry_head.png",
+      "canvas": [
+        21,
+        16
+      ],
+      "content": [
+        17,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          8
+        ]
+      }
+    },
+    "sentry_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/sentry_core.png",
+      "canvas": [
+        25,
+        25
+      ],
+      "content": [
+        21,
+        21
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          12
+        ]
+      }
+    },
+    "sentry_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/sentry_pelvis.png",
+      "canvas": [
+        20,
+        14
+      ],
+      "content": [
+        16,
+        10
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          6
+        ]
+      }
+    },
+    "sentry_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/sentry_arm.png",
+      "canvas": [
+        14,
+        23
+      ],
+      "content": [
+        10,
+        19
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          7,
+          4
+        ]
+      }
+    },
+    "sentry_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/sentry_shoulder.png",
+      "canvas": [
+        20,
+        16
+      ],
+      "content": [
+        16,
+        9
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          6
+        ]
+      }
+    },
+    "sentry_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/sentry_leg.png",
+      "canvas": [
+        14,
+        20
+      ],
+      "content": [
+        10,
+        16
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "sentry_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/sentry_shin.png",
+      "canvas": [
+        19,
+        19
+      ],
+      "content": [
+        15,
+        15
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          3
+        ]
+      }
+    },
+    "sentry_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/sentry_booster.png",
+      "canvas": [
+        19,
+        28
+      ],
+      "content": [
+        15,
+        24
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          14
+        ]
+      }
+    },
+    "sentry_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/sentry_weapon.png",
+      "canvas": [
+        32,
+        12
+      ],
+      "content": [
+        28,
+        7
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          7
+        ],
+        "muzzle": [
+          29,
+          5
+        ]
+      }
+    },
+    "bulwark_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/bulwark_head.png",
+      "canvas": [
+        28,
+        19
+      ],
+      "content": [
+        24,
+        12
+      ],
+      "offset": [
+        2,
+        4
+      ],
+      "anchors": {
+        "pivot": [
+          13,
+          10
+        ]
+      }
+    },
+    "bulwark_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/bulwark_core.png",
+      "canvas": [
+        38,
+        30
+      ],
+      "content": [
+        34,
+        26
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          14
+        ]
+      }
+    },
+    "bulwark_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/bulwark_pelvis.png",
+      "canvas": [
+        32,
+        16
+      ],
+      "content": [
+        28,
+        12
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          7
+        ]
+      }
+    },
+    "bulwark_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/bulwark_arm.png",
+      "canvas": [
+        21,
+        27
+      ],
+      "content": [
+        15,
+        23
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          5
+        ]
+      }
+    },
+    "bulwark_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/bulwark_shoulder.png",
+      "canvas": [
+        34,
+        22
+      ],
+      "content": [
+        29,
+        17
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          8
+        ]
+      }
+    },
+    "bulwark_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/bulwark_leg.png",
+      "canvas": [
+        21,
+        24
+      ],
+      "content": [
+        16,
+        20
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          4
+        ]
+      }
+    },
+    "bulwark_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/bulwark_shin.png",
+      "canvas": [
+        29,
+        24
+      ],
+      "content": [
+        25,
+        20
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          11,
+          4
+        ]
+      }
+    },
+    "bulwark_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/bulwark_booster.png",
+      "canvas": [
+        25,
+        31
+      ],
+      "content": [
+        21,
+        26
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          16
+        ]
+      }
+    },
+    "bulwark_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/bulwark_weapon.png",
+      "canvas": [
+        33,
+        17
+      ],
+      "content": [
+        29,
+        11
+      ],
+      "offset": [
+        2,
+        4
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          10
+        ],
+        "muzzle": [
+          30,
+          7
+        ]
+      }
+    },
+    "kite_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/kite_head.png",
+      "canvas": [
+        17,
+        13
+      ],
+      "content": [
+        13,
+        9
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          6
+        ]
+      }
+    },
+    "kite_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/kite_core.png",
+      "canvas": [
+        20,
+        20
+      ],
+      "content": [
+        16,
+        16
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          10
+        ]
+      }
+    },
+    "kite_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/kite_pelvis.png",
+      "canvas": [
+        17,
+        11
+      ],
+      "content": [
+        13,
+        7
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          5
+        ]
+      }
+    },
+    "kite_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/kite_arm.png",
+      "canvas": [
+        12,
+        18
+      ],
+      "content": [
+        8,
+        14
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          4
+        ]
+      }
+    },
+    "kite_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/kite_shoulder.png",
+      "canvas": [
+        16,
+        13
+      ],
+      "content": [
+        12,
+        9
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          5
+        ]
+      }
+    },
+    "kite_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/kite_leg.png",
+      "canvas": [
+        12,
+        16
+      ],
+      "content": [
+        8,
+        12
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "kite_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/kite_shin.png",
+      "canvas": [
+        15,
+        16
+      ],
+      "content": [
+        11,
+        12
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "kite_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/kite_booster.png",
+      "canvas": [
+        22,
+        22
+      ],
+      "content": [
+        18,
+        17
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          12
+        ]
+      }
+    },
+    "kite_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/kite_weapon.png",
+      "canvas": [
+        23,
+        11
+      ],
+      "content": [
+        19,
+        6
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "grip": [
+          5,
+          6
+        ],
+        "muzzle": [
+          20,
+          4
+        ]
+      }
+    },
+    "stalker_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/stalker_head.png",
+      "canvas": [
+        19,
+        16
+      ],
+      "content": [
+        14,
+        10
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          8
+        ]
+      }
+    },
+    "stalker_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/stalker_core.png",
+      "canvas": [
+        22,
+        24
+      ],
+      "content": [
+        18,
+        20
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          12
+        ]
+      }
+    },
+    "stalker_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/stalker_pelvis.png",
+      "canvas": [
+        18,
+        13
+      ],
+      "content": [
+        14,
+        9
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          6
+        ]
+      }
+    },
+    "stalker_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/stalker_arm.png",
+      "canvas": [
+        13,
+        22
+      ],
+      "content": [
+        9,
+        18
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          4
+        ]
+      }
+    },
+    "stalker_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/stalker_shoulder.png",
+      "canvas": [
+        17,
+        16
+      ],
+      "content": [
+        13,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          6
+        ]
+      }
+    },
+    "stalker_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/stalker_leg.png",
+      "canvas": [
+        13,
+        19
+      ],
+      "content": [
+        9,
+        15
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "stalker_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/stalker_shin.png",
+      "canvas": [
+        17,
+        19
+      ],
+      "content": [
+        13,
+        15
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          7,
+          3
+        ]
+      }
+    },
+    "stalker_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/stalker_booster.png",
+      "canvas": [
+        26,
+        30
+      ],
+      "content": [
+        22,
+        25
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          19,
+          16
+        ]
+      }
+    },
+    "stalker_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/stalker_weapon.png",
+      "canvas": [
+        31,
+        16
+      ],
+      "content": [
+        27,
+        10
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          9
+        ],
+        "muzzle": [
+          28,
+          3
+        ]
+      }
+    },
+    "mortar_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/mortar_head.png",
+      "canvas": [
+        24,
+        18
+      ],
+      "content": [
+        20,
+        13
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          11,
+          9
+        ]
+      }
+    },
+    "mortar_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/mortar_core.png",
+      "canvas": [
+        33,
+        28
+      ],
+      "content": [
+        29,
+        24
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          14
+        ]
+      }
+    },
+    "mortar_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/mortar_pelvis.png",
+      "canvas": [
+        27,
+        15
+      ],
+      "content": [
+        23,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          13,
+          7
+        ]
+      }
+    },
+    "mortar_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/mortar_arm.png",
+      "canvas": [
+        19,
+        26
+      ],
+      "content": [
+        13,
+        22
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          5
+        ]
+      }
+    },
+    "mortar_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/mortar_shoulder.png",
+      "canvas": [
+        26,
+        18
+      ],
+      "content": [
+        22,
+        14
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          7
+        ]
+      }
+    },
+    "mortar_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/mortar_leg.png",
+      "canvas": [
+        19,
+        22
+      ],
+      "content": [
+        14,
+        18
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          4
+        ]
+      }
+    },
+    "mortar_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/mortar_shin.png",
+      "canvas": [
+        25,
+        23
+      ],
+      "content": [
+        21,
+        19
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          10,
+          4
+        ]
+      }
+    },
+    "mortar_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/mortar_booster.png",
+      "canvas": [
+        27,
+        34
+      ],
+      "content": [
+        23,
+        29
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          18
+        ]
+      }
+    },
+    "mortar_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/mortar_weapon.png",
+      "canvas": [
+        34,
+        20
+      ],
+      "content": [
+        30,
+        13
+      ],
+      "offset": [
+        2,
+        5
+      ],
+      "anchors": {
+        "grip": [
+          6,
+          12
+        ],
+        "muzzle": [
+          31,
+          8
+        ]
+      }
+    },
+    "wasp_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/wasp_head.png",
+      "canvas": [
+        15,
+        12
+      ],
+      "content": [
+        11,
+        7
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          7,
+          6
+        ]
+      }
+    },
+    "wasp_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/wasp_core.png",
+      "canvas": [
+        19,
+        18
+      ],
+      "content": [
+        15,
+        14
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          8
+        ]
+      }
+    },
+    "wasp_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/wasp_pelvis.png",
+      "canvas": [
+        16,
+        10
+      ],
+      "content": [
+        12,
+        6
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          4
+        ]
+      }
+    },
+    "wasp_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/wasp_arm.png",
+      "canvas": [
+        12,
+        16
+      ],
+      "content": [
+        8,
+        12
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          4
+        ]
+      }
+    },
+    "wasp_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/wasp_shoulder.png",
+      "canvas": [
+        16,
+        12
+      ],
+      "content": [
+        12,
+        8
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          5
+        ]
+      }
+    },
+    "wasp_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/wasp_leg.png",
+      "canvas": [
+        12,
+        15
+      ],
+      "content": [
+        8,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "wasp_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/wasp_shin.png",
+      "canvas": [
+        15,
+        15
+      ],
+      "content": [
+        11,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          6,
+          3
+        ]
+      }
+    },
+    "wasp_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/wasp_booster.png",
+      "canvas": [
+        20,
+        18
+      ],
+      "content": [
+        16,
+        13
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          9
+        ]
+      }
+    },
+    "wasp_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/wasp_weapon.png",
+      "canvas": [
+        21,
+        11
+      ],
+      "content": [
+        17,
+        6
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "grip": [
+          5,
+          6
+        ],
+        "muzzle": [
+          18,
+          4
+        ]
+      }
+    },
+    "aegis_guard_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/aegis_guard_head.png",
+      "canvas": [
+        26,
+        19
+      ],
+      "content": [
+        22,
+        14
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          10
+        ]
+      }
+    },
+    "aegis_guard_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/aegis_guard_core.png",
+      "canvas": [
+        35,
+        30
+      ],
+      "content": [
+        31,
+        26
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          14
+        ]
+      }
+    },
+    "aegis_guard_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/aegis_guard_pelvis.png",
+      "canvas": [
+        29,
+        16
+      ],
+      "content": [
+        25,
+        12
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          7
+        ]
+      }
+    },
+    "aegis_guard_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/aegis_guard_arm.png",
+      "canvas": [
+        19,
+        27
+      ],
+      "content": [
+        13,
+        23
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          5
+        ]
+      }
+    },
+    "aegis_guard_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/aegis_guard_shoulder.png",
+      "canvas": [
+        29,
+        29
+      ],
+      "content": [
+        23,
+        25
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          15,
+          11
+        ]
+      }
+    },
+    "aegis_guard_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/aegis_guard_leg.png",
+      "canvas": [
+        19,
+        23
+      ],
+      "content": [
+        14,
+        19
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          9,
+          4
+        ]
+      }
+    },
+    "aegis_guard_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/aegis_guard_shin.png",
+      "canvas": [
+        27,
+        23
+      ],
+      "content": [
+        23,
+        19
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          11,
+          4
+        ]
+      }
+    },
+    "aegis_guard_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/aegis_guard_booster.png",
+      "canvas": [
+        28,
+        31
+      ],
+      "content": [
+        24,
+        21
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          21,
+          17
+        ]
+      }
+    },
+    "aegis_guard_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/aegis_guard_weapon.png",
+      "canvas": [
+        27,
+        18
+      ],
+      "content": [
+        23,
+        12
+      ],
+      "offset": [
+        2,
+        4
+      ],
+      "anchors": {
+        "grip": [
+          5,
+          10
+        ],
+        "muzzle": [
+          24,
+          8
+        ]
+      }
+    },
+    "warden_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/warden_head.png",
+      "canvas": [
+        46,
+        32
+      ],
+      "content": [
+        42,
+        28
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          22,
+          17
+        ]
+      }
+    },
+    "warden_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/warden_core.png",
+      "canvas": [
+        64,
+        53
+      ],
+      "content": [
+        59,
+        48
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          32,
+          26
+        ]
+      }
+    },
+    "warden_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/warden_pelvis.png",
+      "canvas": [
+        52,
+        27
+      ],
+      "content": [
+        48,
+        23
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          26,
+          12
+        ]
+      }
+    },
+    "warden_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/warden_arm.png",
+      "canvas": [
+        34,
+        48
+      ],
+      "content": [
+        28,
+        44
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          7
+        ]
+      }
+    },
+    "warden_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/warden_shoulder.png",
+      "canvas": [
+        52,
+        35
+      ],
+      "content": [
+        47,
+        30
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          28,
+          13
+        ]
+      }
+    },
+    "warden_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/warden_leg.png",
+      "canvas": [
+        34,
+        40
+      ],
+      "content": [
+        28,
+        36
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          15,
+          5
+        ]
+      }
+    },
+    "warden_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/warden_shin.png",
+      "canvas": [
+        48,
+        40
+      ],
+      "content": [
+        44,
+        36
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          6
+        ]
+      }
+    },
+    "warden_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/warden_booster.png",
+      "canvas": [
+        47,
+        58
+      ],
+      "content": [
+        42,
+        53
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          33,
+          31
+        ]
+      }
+    },
+    "warden_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/warden_weapon.png",
+      "canvas": [
+        64,
+        25
+      ],
+      "content": [
+        60,
+        16
+      ],
+      "offset": [
+        2,
+        6
+      ],
+      "anchors": {
+        "grip": [
+          10,
+          15
+        ],
+        "muzzle": [
+          61,
+          11
+        ]
+      }
+    },
+    "valkyrie_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/valkyrie_head.png",
+      "canvas": [
+        37,
+        27
+      ],
+      "content": [
+        32,
+        21
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          14
+        ]
+      }
+    },
+    "valkyrie_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/valkyrie_core.png",
+      "canvas": [
+        44,
+        44
+      ],
+      "content": [
+        40,
+        39
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          22,
+          22
+        ]
+      }
+    },
+    "valkyrie_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/valkyrie_pelvis.png",
+      "canvas": [
+        36,
+        22
+      ],
+      "content": [
+        32,
+        18
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          18,
+          10
+        ]
+      }
+    },
+    "valkyrie_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/valkyrie_arm.png",
+      "canvas": [
+        24,
+        40
+      ],
+      "content": [
+        18,
+        36
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          6
+        ]
+      }
+    },
+    "valkyrie_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/valkyrie_shoulder.png",
+      "canvas": [
+        35,
+        27
+      ],
+      "content": [
+        31,
+        21
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          19,
+          10
+        ]
+      }
+    },
+    "valkyrie_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/valkyrie_leg.png",
+      "canvas": [
+        24,
+        33
+      ],
+      "content": [
+        19,
+        29
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          11,
+          5
+        ]
+      }
+    },
+    "valkyrie_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/valkyrie_shin.png",
+      "canvas": [
+        33,
+        33
+      ],
+      "content": [
+        29,
+        29
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          13,
+          5
+        ]
+      }
+    },
+    "valkyrie_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/valkyrie_booster.png",
+      "canvas": [
+        60,
+        66
+      ],
+      "content": [
+        55,
+        61
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          50,
+          35
+        ]
+      }
+    },
+    "valkyrie_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/valkyrie_weapon.png",
+      "canvas": [
+        54,
+        18
+      ],
+      "content": [
+        50,
+        9
+      ],
+      "offset": [
+        2,
+        5
+      ],
+      "anchors": {
+        "grip": [
+          9,
+          10
+        ],
+        "muzzle": [
+          51,
+          7
+        ]
+      }
+    },
+    "helios_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/helios_head.png",
+      "canvas": [
+        43,
+        30
+      ],
+      "content": [
+        37,
+        22
+      ],
+      "offset": [
+        3,
+        5
+      ],
+      "anchors": {
+        "pivot": [
+          21,
+          16
+        ]
+      }
+    },
+    "helios_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/helios_core.png",
+      "canvas": [
+        60,
+        49
+      ],
+      "content": [
+        55,
+        44
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          30,
+          24
+        ]
+      }
+    },
+    "helios_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/helios_pelvis.png",
+      "canvas": [
+        49,
+        25
+      ],
+      "content": [
+        45,
+        21
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          24,
+          11
+        ]
+      }
+    },
+    "helios_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/helios_arm.png",
+      "canvas": [
+        32,
+        45
+      ],
+      "content": [
+        26,
+        41
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          15,
+          7
+        ]
+      }
+    },
+    "helios_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/helios_shoulder.png",
+      "canvas": [
+        47,
+        30
+      ],
+      "content": [
+        42,
+        25
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          26,
+          12
+        ]
+      }
+    },
+    "helios_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/helios_leg.png",
+      "canvas": [
+        32,
+        37
+      ],
+      "content": [
+        26,
+        33
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          5
+        ]
+      }
+    },
+    "helios_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/helios_shin.png",
+      "canvas": [
+        45,
+        38
+      ],
+      "content": [
+        41,
+        34
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          6
+        ]
+      }
+    },
+    "helios_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/helios_booster.png",
+      "canvas": [
+        61,
+        61
+      ],
+      "content": [
+        56,
+        56
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          50,
+          39
+        ]
+      }
+    },
+    "helios_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/helios_weapon.png",
+      "canvas": [
+        55,
+        22
+      ],
+      "content": [
+        51,
+        14
+      ],
+      "offset": [
+        2,
+        5
+      ],
+      "anchors": {
+        "grip": [
+          9,
+          13
+        ],
+        "muzzle": [
+          52,
+          11
+        ]
+      }
+    },
+    "dreadnought_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/dreadnought_head.png",
+      "canvas": [
+        54,
+        31
+      ],
+      "content": [
+        49,
+        23
+      ],
+      "offset": [
+        2,
+        5
+      ],
+      "anchors": {
+        "pivot": [
+          26,
+          17
+        ]
+      }
+    },
+    "dreadnought_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/dreadnought_core.png",
+      "canvas": [
+        67,
+        52
+      ],
+      "content": [
+        62,
+        47
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          33,
+          26
+        ]
+      }
+    },
+    "dreadnought_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/dreadnought_pelvis.png",
+      "canvas": [
+        54,
+        26
+      ],
+      "content": [
+        50,
+        22
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          26,
+          12
+        ]
+      }
+    },
+    "dreadnought_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/dreadnought_arm.png",
+      "canvas": [
+        35,
+        51
+      ],
+      "content": [
+        28,
+        47
+      ],
+      "offset": [
+        4,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          7
+        ]
+      }
+    },
+    "dreadnought_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/dreadnought_shoulder.png",
+      "canvas": [
+        59,
+        35
+      ],
+      "content": [
+        54,
+        30
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          32,
+          13
+        ]
+      }
+    },
+    "dreadnought_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/dreadnought_leg.png",
+      "canvas": [
+        35,
+        39
+      ],
+      "content": [
+        29,
+        35
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          16,
+          5
+        ]
+      }
+    },
+    "dreadnought_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/dreadnought_shin.png",
+      "canvas": [
+        50,
+        40
+      ],
+      "content": [
+        46,
+        36
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          19,
+          6
+        ]
+      }
+    },
+    "dreadnought_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/dreadnought_booster.png",
+      "canvas": [
+        62,
+        52
+      ],
+      "content": [
+        57,
+        46
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          51,
+          30
+        ]
+      }
+    },
+    "dreadnought_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/dreadnought_weapon.png",
+      "canvas": [
+        72,
+        26
+      ],
+      "content": [
+        68,
+        20
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "grip": [
+          11,
+          15
+        ],
+        "muzzle": [
+          69,
+          13
+        ]
+      }
+    },
+    "seraph_head": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/seraph_head.png",
+      "canvas": [
+        35,
+        29
+      ],
+      "content": [
+        30,
+        25
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          17,
+          15
+        ]
+      }
+    },
+    "seraph_core": {
+      "target": "rook.core",
+      "resource": null,
+      "source": "native_sources/seraph_core.png",
+      "canvas": [
+        49,
+        48
+      ],
+      "content": [
+        45,
+        43
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          24,
+          24
+        ]
+      }
+    },
+    "seraph_pelvis": {
+      "target": "rook.pelvis",
+      "resource": null,
+      "source": "native_sources/seraph_pelvis.png",
+      "canvas": [
+        40,
+        25
+      ],
+      "content": [
+        36,
+        21
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          20,
+          11
+        ]
+      }
+    },
+    "seraph_arm": {
+      "target": "rook.arm",
+      "resource": null,
+      "source": "native_sources/seraph_arm.png",
+      "canvas": [
+        26,
+        45
+      ],
+      "content": [
+        20,
+        41
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          13,
+          7
+        ]
+      }
+    },
+    "seraph_shoulder": {
+      "target": "rook.shoulder",
+      "resource": null,
+      "source": "native_sources/seraph_shoulder.png",
+      "canvas": [
+        37,
+        31
+      ],
+      "content": [
+        33,
+        25
+      ],
+      "offset": [
+        2,
+        3
+      ],
+      "anchors": {
+        "pivot": [
+          20,
+          12
+        ]
+      }
+    },
+    "seraph_leg": {
+      "target": "rook.leg",
+      "resource": null,
+      "source": "native_sources/seraph_leg.png",
+      "canvas": [
+        26,
+        37
+      ],
+      "content": [
+        21,
+        33
+      ],
+      "offset": [
+        3,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          12,
+          5
+        ]
+      }
+    },
+    "seraph_shin": {
+      "target": "rook.shin",
+      "resource": null,
+      "source": "native_sources/seraph_shin.png",
+      "canvas": [
+        37,
+        38
+      ],
+      "content": [
+        33,
+        34
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          14,
+          6
+        ]
+      }
+    },
+    "seraph_booster": {
+      "target": "rook.booster",
+      "resource": null,
+      "source": "native_sources/seraph_booster.png",
+      "canvas": [
+        72,
+        80
+      ],
+      "content": [
+        67,
+        76
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          60,
+          42
+        ]
+      }
+    },
+    "seraph_weapon": {
+      "target": "weapon.pulse",
+      "resource": null,
+      "source": "native_sources/seraph_weapon.png",
+      "canvas": [
+        77,
+        22
+      ],
+      "content": [
+        73,
+        12
+      ],
+      "offset": [
+        2,
+        6
+      ],
+      "anchors": {
+        "grip": [
+          12,
+          13
+        ],
+        "muzzle": [
+          74,
+          13
+        ]
+      }
+    },
+    "elite_crest": {
+      "target": "rook.head",
+      "resource": null,
+      "source": "native_sources/elite_crest.png",
+      "canvas": [
+        19,
+        15
+      ],
+      "content": [
+        15,
+        11
+      ],
+      "offset": [
+        2,
+        2
+      ],
+      "anchors": {
+        "pivot": [
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "idle_compare": {
+    "reference": "rook_design_1x.png",
+    "scene": "tests/scenes/m2_stock_rook.tscn",
+    "anchor_x": 48
+  }
+}

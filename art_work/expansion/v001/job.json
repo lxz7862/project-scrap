@@ -1,0 +1,352 @@
+{
+  "family": "expansion",
+  "version": "v001",
+  "reference": "reference.png",
+  "generator": "Codex built-in ImageGen",
+  "prompt_file": "prompt.txt",
+  "palette": "expansion",
+  "pixel_size": 8,
+  "standalone_parts": true,
+  "assets": {
+    "stalker_head": {
+      "target": "stalker.head",
+      "source": "source.png",
+      "crop": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "content": [
+        17,
+        12
+      ]
+    },
+    "stalker_core": {
+      "target": "stalker.core",
+      "source": "source.png",
+      "crop": [
+        256,
+        0,
+        512,
+        256
+      ],
+      "content": [
+        27,
+        24
+      ]
+    },
+    "stalker_leg": {
+      "target": "stalker.leg",
+      "source": "source.png",
+      "crop": [
+        512,
+        0,
+        768,
+        256
+      ],
+      "content": [
+        15,
+        19
+      ]
+    },
+    "stalker_shoulder": {
+      "target": "stalker.shoulder",
+      "source": "source.png",
+      "crop": [
+        768,
+        0,
+        1024,
+        256
+      ],
+      "content": [
+        17,
+        11
+      ]
+    },
+    "mortar_head": {
+      "target": "mortar.head",
+      "source": "source.png",
+      "crop": [
+        0,
+        256,
+        256,
+        512
+      ],
+      "content": [
+        17,
+        12
+      ]
+    },
+    "mortar_core": {
+      "target": "mortar.core",
+      "source": "source.png",
+      "crop": [
+        256,
+        256,
+        509,
+        512
+      ],
+      "content": [
+        28,
+        23
+      ]
+    },
+    "mortar_shoulder": {
+      "target": "mortar.shoulder",
+      "source": "source.png",
+      "crop": [
+        509,
+        256,
+        748,
+        512
+      ],
+      "content": [
+        21,
+        11
+      ]
+    },
+    "mortar_cannon": {
+      "target": "mortar.cannon",
+      "source": "source.png",
+      "crop": [
+        748,
+        256,
+        1024,
+        512
+      ],
+      "content": [
+        30,
+        12
+      ]
+    },
+    "wasp_head": {
+      "target": "wasp.head",
+      "source": "source.png",
+      "crop": [
+        0,
+        512,
+        256,
+        768
+      ],
+      "content": [
+        15,
+        11
+      ]
+    },
+    "wasp_core": {
+      "target": "wasp.core",
+      "source": "source.png",
+      "crop": [
+        256,
+        512,
+        512,
+        768
+      ],
+      "content": [
+        22,
+        18
+      ]
+    },
+    "wasp_booster": {
+      "target": "wasp.booster",
+      "source": "source.png",
+      "crop": [
+        512,
+        512,
+        768,
+        768
+      ],
+      "content": [
+        17,
+        18
+      ]
+    },
+    "aegis_head": {
+      "target": "aegis.head",
+      "source": "source.png",
+      "crop": [
+        768,
+        512,
+        1024,
+        768
+      ],
+      "content": [
+        19,
+        13
+      ]
+    },
+    "aegis_core": {
+      "target": "aegis.core",
+      "source": "source.png",
+      "crop": [
+        0,
+        768,
+        256,
+        1024
+      ],
+      "content": [
+        27,
+        23
+      ]
+    },
+    "aegis_shoulder": {
+      "target": "aegis.shoulder",
+      "source": "source.png",
+      "crop": [
+        256,
+        768,
+        512,
+        1024
+      ],
+      "content": [
+        24,
+        14
+      ]
+    },
+    "valkyrie_head": {
+      "target": "valkyrie.head",
+      "source": "source.png",
+      "crop": [
+        512,
+        768,
+        768,
+        1024
+      ],
+      "content": [
+        19,
+        13
+      ]
+    },
+    "valkyrie_core": {
+      "target": "valkyrie.core",
+      "source": "source.png",
+      "crop": [
+        768,
+        768,
+        1024,
+        1024
+      ],
+      "content": [
+        32,
+        26
+      ]
+    },
+    "valkyrie_shoulder": {
+      "target": "valkyrie.shoulder",
+      "source": "source.png",
+      "crop": [
+        0,
+        1024,
+        248,
+        1280
+      ],
+      "content": [
+        23,
+        14
+      ]
+    },
+    "valkyrie_booster": {
+      "target": "valkyrie.booster",
+      "source": "source.png",
+      "crop": [
+        248,
+        1024,
+        477,
+        1280
+      ],
+      "content": [
+        23,
+        27
+      ]
+    },
+    "valkyrie_lance": {
+      "target": "valkyrie.lance",
+      "source": "source.png",
+      "crop": [
+        477,
+        1024,
+        777,
+        1280
+      ],
+      "content": [
+        34,
+        11
+      ]
+    },
+    "helios_head": {
+      "target": "helios.head",
+      "source": "source.png",
+      "crop": [
+        777,
+        1024,
+        1024,
+        1280
+      ],
+      "content": [
+        20,
+        13
+      ]
+    },
+    "helios_core": {
+      "target": "helios.core",
+      "source": "source.png",
+      "crop": [
+        0,
+        1280,
+        260,
+        1536
+      ],
+      "content": [
+        34,
+        27
+      ]
+    },
+    "helios_shoulder": {
+      "target": "helios.shoulder",
+      "source": "source.png",
+      "crop": [
+        260,
+        1280,
+        492,
+        1536
+      ]
+    },
+    "helios_booster": {
+      "target": "helios.booster",
+      "source": "source.png",
+      "crop": [
+        492,
+        1280,
+        720,
+        1536
+      ],
+      "content": [
+        23,
+        24
+      ]
+    },
+    "cryo_lance": {
+      "target": "cryo.lance",
+      "source": "source.png",
+      "crop": [
+        720,
+        1280,
+        1024,
+        1536
+      ],
+      "content": [
+        33,
+        11
+      ]
+    }
+  },
+  "tests": [
+    {
+      "script": "tests/dragon_pose_check.gd",
+      "expect": "DRAGON PASS",
+      "frames": 240
+    }
+  ],
+  "outline": "#131c24"
+}
